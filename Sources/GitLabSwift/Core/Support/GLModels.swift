@@ -142,6 +142,8 @@ public extension GLModel {
         public let name: String
         public let created_at: Date?
         public let default_branch: String?
+        public let ssh_url_to_repo: URL?
+        public let http_url_to_repo: URL?
         public let web_url: URL?
         public let avatar_url: URL?
         public let star_count: Int
