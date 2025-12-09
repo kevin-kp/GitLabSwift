@@ -139,6 +139,9 @@ public extension GLModel {
     struct Project: Codable {
         public let id: Int
         public let name: String
+        public let name_with_namespace: String
+        public let path: String
+        public let path_with_namespace: String
         public let description: String?
         public let created_at: Date?
         public let default_branch: String?
